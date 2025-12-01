@@ -1,0 +1,15 @@
+streamlit
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+statsmodels
+prophet
+tensorflow
+textblob
+requests
+beautifulsoup4
+lxml
